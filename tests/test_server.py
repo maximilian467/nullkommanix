@@ -166,3 +166,11 @@ def test_beenden_wartet_auf_die_uebermittlung(server, datenordner):
         assert ruf(server, "einrichtung")[1]["einrichtung"]["sendet"] is True
     assert server_mod._fragen({**zugang, "token": "falsch"}, "beenden", {}) is None
     assert server_mod._fragen(zugang, "beenden", {}) == {"beendet": True}
+
+
+def test_start_wartet_nicht_auf_die_namensaufloesung(monkeypatch):
+    """Auf dem Mac dauert die Suche nach dem Rechnernamen so lange, dass die Oberfläche als nicht gestartet galt."""
+    monkeypatch.setattr("socket.getfqdn", lambda *_: pytest.fail("Rechnername gesucht"))
+    s = Server(0)
+    s.server_close()
+    assert s.server_port and s.adresse.startswith("http://127.0.0.1:")

@@ -7,6 +7,7 @@ import binascii
 import functools
 import json
 import secrets
+import socketserver
 import os
 import subprocess
 import sys
@@ -342,6 +343,11 @@ class Server(ThreadingHTTPServer):
         self.zuletzt = time.monotonic()
         self.hosts = {f"127.0.0.1:{self.server_port}", f"localhost:{self.server_port}"}
 
+    def server_bind(self) -> None:
+        # HTTPServer sucht hier den Namen des Rechners. Auf dem Mac dauert das je nach Netz viele Sekunden.
+        socketserver.TCPServer.server_bind(self)
+        self.server_name, self.server_port = self.server_address[:2]
+
     @property
     def adresse(self) -> str:
         # Hinter dem # bleibt das Token im Browser und landet in keinem Protokoll.
@@ -438,7 +444,7 @@ def starten(port: int = 0, browser: bool = True, dienst: bool = False) -> None:
     if dienst:
         threading.Thread(target=_leerlauf, args=(server,), daemon=True).start()
     else:
-        print(f"E-Bilanz läuft. Falls sich kein Browser öffnet, diese Adresse öffnen:\n\n  {server.adresse}\n")
+        print(f"Nullkommanix läuft. Falls sich kein Browser öffnet, diese Adresse öffnen:\n\n  {server.adresse}\n")
         print("Zum Beenden dieses Fenster schließen oder Strg+C drücken.", flush=True)
         if browser:
             threading.Timer(0.3, webbrowser.open, [server.adresse]).start()

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nullkommanix</title>
+<link rel="icon" href="zeichen.svg" type="image/svg+xml">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div id="app"><p class="laden">Einen Moment, die amtliche Taxonomie wird geladen …</p></div>
+<dialog id="auswahl" aria-label="Position auswählen">
+  <div class="suche">
+    <input id="suchfeld" type="search" placeholder="Suchen, zum Beispiel Bank, Miete, Pkw" autocomplete="off" aria-label="Position suchen" aria-controls="treffer">
+    <button id="auswahl-zu" class="leise" type="button">Schließen</button>
+  </div>
+  <div id="treffer" role="listbox" aria-label="Treffer"></div>
+</dialog>
+<div id="notiz" role="status" aria-live="polite"></div>
+<noscript>Dieses Programm braucht JavaScript.</noscript>
+<script src="app.js" type="module"></script>
+</body>
+</html>

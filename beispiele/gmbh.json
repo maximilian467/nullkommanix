@@ -1,0 +1,343 @@
+{
+ "format": 1,
+ "unternehmen": {
+  "name": "Beispiel Software GmbH",
+  "rechtsform": "GMBH",
+  "strasse": "Musterweg",
+  "hausnummer": "1a",
+  "plz": "50667",
+  "ort": "Köln",
+  "land": "Deutschland",
+  "steuernummer": "5215012345678",
+  "steuer_id": "",
+  "wirtschafts_id": "",
+  "gegenstand": "Softwareentwicklung",
+  "einkunftsart": "trade",
+  "telefon": "",
+  "email": ""
+ },
+ "abschluss": {
+  "beginn": "2025-01-01",
+  "ende": "2025-12-31",
+  "vorjahr_beginn": "",
+  "vorjahr_ende": "",
+  "verfahren": "GKV",
+  "stand": "E",
+  "betriebsvermoegen_vorjahr": 3800000,
+  "kapitalanpassung": 0,
+  "ausschuettungen": 1000000,
+  "einlagen": 0,
+  "kontennachweis_grund": ""
+ },
+ "konten": [
+  {
+   "nummer": "0320",
+   "name": "Pkw",
+   "saldo": 1800000,
+   "position": "bs.ass.fixAss.tan.otherEquipm.passengerCars",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0420",
+   "name": "Büroeinrichtung",
+   "saldo": 600050,
+   "position": "bs.ass.fixAss.tan.otherEquipm.office",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0480",
+   "name": "Geringwertige Wirtschaftsgüter",
+   "saldo": 0,
+   "position": "bs.ass.fixAss.tan.otherEquipm.gwg",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "1200",
+   "name": "Bank",
+   "saldo": 4149950,
+   "position": "bs.ass.currAss.cashEquiv.bank",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "1000",
+   "name": "Kasse",
+   "saldo": 25000,
+   "position": "bs.ass.currAss.cashEquiv.cash",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "1400",
+   "name": "Forderungen aus Lieferungen und Leistungen",
+   "saldo": 1190000,
+   "position": "bs.ass.currAss.receiv.trade.other",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0980",
+   "name": "Aktive Rechnungsabgrenzung",
+   "saldo": 35000,
+   "position": "bs.ass.prepaidExp",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "1600",
+   "name": "Verbindlichkeiten aus Lieferungen und Leistungen",
+   "saldo": -300000,
+   "position": "bs.eqLiab.liab.trade.genOther",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "1790",
+   "name": "Umsatzsteuer Vorjahr",
+   "saldo": -500000,
+   "position": "bs.eqLiab.liab.other.theroffTax",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0970",
+   "name": "Sonstige Rückstellungen",
+   "saldo": -200000,
+   "position": "bs.eqLiab.accruals.other",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "8400",
+   "name": "Erlöse 19 % USt",
+   "saldo": -12000000,
+   "position": "is.netIncome.regular.operatingTC.grossTradingProfit.totalOutput.netSales.grossSales.generalRateVAT",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4120",
+   "name": "Gehälter",
+   "saldo": 4500000,
+   "position": "is.netIncome.regular.operatingTC.staff.salaries.misc",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4130",
+   "name": "Gesetzliche soziale Aufwendungen",
+   "saldo": 900000,
+   "position": "is.netIncome.regular.operatingTC.staff.social.socExp.other",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4210",
+   "name": "Miete",
+   "saldo": 1200000,
+   "position": "is.netIncome.regular.operatingTC.otherCost.leaseFix.other",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4830",
+   "name": "Abschreibungen auf Sachanlagen",
+   "saldo": 750000,
+   "position": "is.netIncome.regular.operatingTC.deprAmort.fixAss.tan.other",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4855",
+   "name": "Sofortabschreibung GWG",
+   "saldo": 50000,
+   "position": "is.netIncome.regular.operatingTC.deprAmort.fixAss.tan.lowValueAs",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4950",
+   "name": "Rechts- und Beratungskosten",
+   "saldo": 600000,
+   "position": "is.netIncome.regular.operatingTC.otherCost.legalConsulting",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "2200",
+   "name": "Körperschaftsteuer",
+   "saldo": 600000,
+   "position": "is.netIncome.tax.kst",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "2208",
+   "name": "Solidaritätszuschlag",
+   "saldo": 33000,
+   "position": "is.netIncome.tax.soli",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "4320",
+   "name": "Gewerbesteuer",
+   "saldo": 567000,
+   "position": "is.netIncome.tax.gewst",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0957",
+   "name": "Gewerbesteuerrückstellung",
+   "saldo": -567000,
+   "position": "bs.eqLiab.accruals.tax.gewst",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0963",
+   "name": "Körperschaftsteuerrückstellung",
+   "saldo": -633000,
+   "position": "bs.eqLiab.accruals.tax.kst",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0800",
+   "name": "Gezeichnetes Kapital",
+   "saldo": -2500000,
+   "position": "bs.eqLiab.equity.subscribed.corp",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  },
+  {
+   "nummer": "0860",
+   "name": "Gewinnvortrag vor Verwendung",
+   "saldo": -300000,
+   "position": "bs.eqLiab.equity.retainedEarnings",
+   "gesellschafter": "",
+   "kapitalart": "",
+   "bewegung": "",
+   "vorschlag": false
+  }
+ ],
+ "anlagen": [
+  {
+   "position": "bs.ass.fixAss.tan.otherEquipm.passengerCars",
+   "ahk_beginn": 3000000,
+   "zugang": 0,
+   "abgang": 0,
+   "umbuchung": 0,
+   "afa_beginn": 600000,
+   "afa_planmaessig": 600000,
+   "afa_ausserplanmaessig": 0,
+   "afa_sonder": 0,
+   "afa_7g": 0,
+   "afa_6b": 0,
+   "afa_abgang": 0,
+   "afa_umbuchung": 0,
+   "zuschreibung": 0
+  },
+  {
+   "position": "bs.ass.fixAss.tan.otherEquipm.office",
+   "ahk_beginn": 700050,
+   "zugang": 200000,
+   "abgang": 0,
+   "umbuchung": 0,
+   "afa_beginn": 150000,
+   "afa_planmaessig": 150000,
+   "afa_ausserplanmaessig": 0,
+   "afa_sonder": 0,
+   "afa_7g": 0,
+   "afa_6b": 0,
+   "afa_abgang": 0,
+   "afa_umbuchung": 0,
+   "zuschreibung": 0
+  },
+  {
+   "position": "bs.ass.fixAss.tan.otherEquipm.gwg",
+   "ahk_beginn": 0,
+   "zugang": 50000,
+   "abgang": 0,
+   "umbuchung": 0,
+   "afa_beginn": 0,
+   "afa_planmaessig": 50000,
+   "afa_ausserplanmaessig": 0,
+   "afa_sonder": 0,
+   "afa_7g": 0,
+   "afa_6b": 0,
+   "afa_abgang": 0,
+   "afa_umbuchung": 0,
+   "zuschreibung": 0
+  }
+ ],
+ "gesellschafter": [
+  {
+   "nummer": "1",
+   "name": "Muster",
+   "vorname": "Kim",
+   "steuernummer": "",
+   "steuer_id": "86095742719",
+   "wirtschafts_id": "",
+   "rechtsform": "NPP",
+   "gruppe": "limPartner",
+   "anteil_zaehler": "25000",
+   "anteil_nenner": "25000",
+   "ergebnisanteil": null,
+   "ergebnis_konto": "VK",
+   "sonderbilanz": false,
+   "ergaenzungsbilanz": false
+  }
+ ],
+ "gewinnermittlung": {}
+}

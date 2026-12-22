@@ -1,0 +1,19 @@
+HIER KOMMEN IHRE UNTERLAGEN HINEIN
+
+Unbedingt nötig:
+  - Summen- und Saldenliste des Jahres (CSV oder Excel, zur Not PDF),
+    nach allen Abschlussbuchungen
+
+Hilfreich:
+  - Bilanz und GuV des Jahres aus der Buchhaltung (zum Vergleich)
+  - Bilanz oder E-Bilanz des Vorjahres
+  - Anlagenverzeichnis oder Anlagenspiegel
+  - ein Steuerbescheid (wegen Steuernummer und Anschrift)
+  - bei Personengesellschaften: Gesellschafter, Anteile, Gewinnverteilung
+
+Danach im Programmordner Claude Code oder Codex starten und schreiben:
+  Mach meine E-Bilanz.
+
+Alles in diesem Ordner bleibt auf Ihrem Rechner und wird nicht zu GitHub
+hochgeladen. Der KI-Anbieter, dessen Agenten Sie benutzen, verarbeitet die
+Inhalte aber. Bitte prüfen Sie, ob das für Ihre Daten in Ordnung ist.

@@ -1,0 +1,26 @@
+[project]
+name = "nullkommanix"
+version = "0.2.0"
+description = "Ihre E-Bilanz für 0,nix €: E-Bilanz nach § 5b EStG mit einem KI-Agenten erstellen, prüfen und selbst senden"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Maximilian Köhlenbeck" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Quellcode = "https://github.com/maximilian467/nullkommanix"
+
+[project.optional-dependencies]
+test = ["pytest", "arelle-release"]
+
+[tool.setuptools]
+packages = ["ebilanz"]
+package-data = { ebilanz = ["web/*"] }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["arelle: unabhängige XBRL-Prüfung, dauert einige Minuten"]
+
+[tool.ruff]
+line-length = 120

@@ -1,0 +1,15 @@
+# Unterlagen und Steuerdaten dürfen nie in das Repository
+/eingang/*
+!/eingang/LIESMICH.txt
+/daten/
+*.pfx
+*.p12
+*.xbrl
+
+/taxonomien/
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+*.egg-info/
+.claude/settings.local.json
